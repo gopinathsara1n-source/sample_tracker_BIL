@@ -1,0 +1,39 @@
+{
+ "id": "20261204T123635Z",
+ "published_at": "2026-12-04T18:06:35+05:30",
+ "published_by": "seed",
+ "note": "initial load",
+ "report": {
+  "processed_at": "2026-12-04T18:06:35+05:30",
+  "orders_sheet": "29-11-26(26-27)",
+  "details_sheet": "Details",
+  "orders_rows_read": 6380,
+  "blank_rows_dropped": 1463,
+  "excluded_type_rows": {
+   "PRODUCTION": 1309,
+   "IMPORT": 113
+  },
+  "dispatch_rows_read": 92403,
+  "dispatch_delivered_rows": 11375,
+  "dispatch_issue_rows": 3470,
+  "rows_kept": 3495,
+  "counted_rows": 3493,
+  "not_counted_rows": 2,
+  "completed": 2369,
+  "wip": 1124,
+  "unknown_status": 0,
+  "need_attention_rows": 254,
+  "need_attention_pct": 0.0727,
+  "reason_counts": {
+   "Duplicate order key": 201,
+   "Dispatch found in Details": 62,
+   "Delivered in orders sheet but dispatch date missing/invalid in Details": 16,
+   "Delivered in orders sheet but no dispatch found in Details": 9,
+   "Dispatch date earlier than order date": 5,
+   "TYPE is blank": 2,
+   "Excel error value in Colour": 1
+  }
+ },
+ "rows": 3495,
+ "counted_rows": 3493
+}
